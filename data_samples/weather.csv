@@ -1,0 +1,8 @@
+date,location,temperature_c,humidity_pct,rainfall_mm,rain_probability_pct,wind_kph
+2026-08-23,Thanjavur,32.1,78,4.2,55,12
+2026-08-24,Thanjavur,33.4,74,0.0,20,10
+2026-08-25,Thanjavur,31.8,82,12.5,70,15
+2026-08-26,Thanjavur,30.5,85,18.0,80,18
+2026-08-27,Thanjavur,32.9,71,0.0,15,9
+2026-08-28,Thanjavur,34.2,68,0.0,10,11
+2026-08-29,Thanjavur,33.0,76,2.1,40,13

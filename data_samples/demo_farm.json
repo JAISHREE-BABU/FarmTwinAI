@@ -1,0 +1,16 @@
+{
+  "farm_id": "FARM001",
+  "farmer_name": "Murugan S.",
+  "location": "Thanjavur, Tamil Nadu, India",
+  "area_acres": 5.0,
+  "crop": "Paddy",
+  "crop_variety": "ADT-45",
+  "soil_type": "Loamy",
+  "irrigation_method": "Canal irrigation",
+  "previous_crop": "Paddy",
+  "previous_yield": "22 quintals/acre",
+  "farming_practices": "Conventional tillage, chemical + organic fertilizer mix",
+  "preferred_language": "en",
+  "crop_stage": "Flowering",
+  "note": "Sowing/harvest dates are generated relative to today's date at load time (see data/mock_data.py) so the demo always shows a realistic, in-progress crop cycle."
+}
