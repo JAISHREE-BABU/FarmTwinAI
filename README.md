@@ -358,7 +358,3 @@ This is a decision-support prototype, not an authoritative agronomic system. Est
 always labeled as such, confidence is always shown, pest/disease output is never a confirmed diagnosis, and
 the app never recommends unsafe agrochemical use. Farmers are encouraged to verify high-stakes decisions
 with a local agricultural expert.
-
----
-
-🤖 Built with [Claude Code](https://claude.com/claude-code)
